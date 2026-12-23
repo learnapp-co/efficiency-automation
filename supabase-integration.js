@@ -5,7 +5,7 @@ class SupabaseAPI {
     constructor() {
         // Your Supabase configuration
         this.supabaseUrl = 'https://ygazzjwpazxekyqnsrsi.supabase.co';
-        this.supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlnYXp6andwYXp4ZWt5cW5zcnNpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTczMjYwNTQsImV4cCI6MjA3MjkwMjA1NH0.t96cTbq_Yc3-FCMvPYTBoD_eQVTuTE9yKPlaKNHTGY4';
+        this.supabaseKey = 'sb_publishable_lyVO9wjlear1gO2h4hNkPg_jcI91CIP';
         
         // Initialize Supabase client
         this.supabase = null;
